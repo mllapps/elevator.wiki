@@ -10,7 +10,7 @@ Normal RAM to work with. No special function.
 
 Normal application area to write the software. No special function.
 
-### PARAMS
+### APPINFO
 
 Compile and software informations generated at build time or statically added by the developer.
 
