@@ -5,3 +5,7 @@ This is a nice tool to flash directly from the terminal. Normally it will automa
 ```
 st-flash erase
 ```
+
+### References
+
+https://github.com/texane/stlink/blob/master/doc/man/st-flash.md
