@@ -17,3 +17,5 @@
 | 2   | SWDIO | |
 | 3   | SWCLK | |
 | 4   | GND   | |
+
+For the SWO tracing feature you have to connect the SWO from the ST-Link to PB3 on the STM32F103 Board.
